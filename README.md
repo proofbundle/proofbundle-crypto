@@ -1,4 +1,4 @@
-# proofbundle-crypto-2026-07-28
+# proofbundle-crypto
 
 The from-scratch JavaScript cryptography of ProofBundle (`crypto/`) and the `src/` modules its tests import, with their git history: 32 commits, 2026-07-28 to 2026-12-09. Commit dates are the original ones.
 
