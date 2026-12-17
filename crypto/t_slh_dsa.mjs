@@ -25,8 +25,8 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import * as S from './slh-dsa.mjs';
 
-const NOBLE = '<host path>';
-const CORPUS = '<host path>';
+const NOBLE = process.env.PB_NOBLE_BUNDLE || '(set PB_NOBLE_BUNDLE to a noble post-quantum bundle to run this differential)';
+const CORPUS = new URL('./vectors/slh-dsa-sha2-128f-standard-vectors.json', import.meta.url);
 
 let pass = 0, fail = 0, skipped = 0;
 function check(label, cond, detail = '') {

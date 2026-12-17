@@ -1,0 +1,24 @@
+t_aes.mjs	0	14 pass, 0 fail
+t_aes_gcm_siv.mjs	0	106 pass, 0 fail
+t_aes_keywrap.mjs	0	13 pass, 0 fail
+t_aibom.mjs	0	ALL PASS
+t_blake2.mjs	0	55 pass, 0 fail
+t_blake3.mjs	0	133 pass, 0 fail
+t_chacha20_poly1305.mjs	0	53 pass, 0 fail
+t_confidential.mjs	0	confidential provenance: 96 pass, 0 fail
+t_ecdsa.mjs	0	148 pass, 0 fail
+t_ecdsa_der_strict.mjs	0	74 pass, 0 fail
+t_ed25519.mjs	0	ed25519: 177 pass, 0 fail
+t_ed448.mjs	0	Ed448 vs OpenSSL + on-disk KAT: 148 pass, 0 fail
+t_hybrids.mjs	0	53 pass, 0 fail
+t_keccak.mjs	0	keccak: 146 pass, 0 fail
+t_mldsa.mjs	0	51 pass, 0 fail
+t_mlkem.mjs	0	mlkem: 40 pass, 0 fail
+t_native_profile.mjs	0	}
+t_ref.mjs	0	cross-implementation: 45 pass, 0 fail  (9 vectors x 5 checks)
+t_rsa_pkcs1v15.mjs	0	105 pass, 0 fail
+t_sha256.mjs	0	6/6 vectors match node:crypto
+t_sha512.mjs	0	sha512/384: 56 pass, 0 fail
+t_slh_dsa.mjs	0	19 pass, 0 fail, 2 skipped
+t_vault_stream.mjs	0	PB-VAULT-1: 11 assertions passed
+t_x448.mjs	0	X448 vs OpenSSL: 46 pass, 0 fail

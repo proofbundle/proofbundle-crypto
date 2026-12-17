@@ -1,0 +1,5 @@
+finding: corpus seed is 32 bytes, FIPS 205 needs 48; case unusable
+skip corpus case: corpus seed length not FIPS 205
+skip noble differential: ENOENT: no such file or directory, open '(set PB_NOBLE_BUNDLE to a noble post-quantum bundle to run this differential)'
+
+19 pass, 0 fail, 2 skipped

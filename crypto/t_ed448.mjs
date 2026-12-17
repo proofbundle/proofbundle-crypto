@@ -10,7 +10,7 @@ import { createPrivateKey, createPublicKey, generateKeyPairSync, randomBytes, si
 import { readFileSync } from 'node:fs';
 import { keyPairFromSeed, sign, verify } from './ed448.mjs';
 
-const KAT = '<host path>';
+const KAT = new URL('./vectors/ed448-ground-truth.json', import.meta.url);
 const hex = (b) => Buffer.from(b).toString('hex');
 const unb = (h) => Uint8Array.from(h.match(/../g).map((x) => parseInt(x, 16)));
 

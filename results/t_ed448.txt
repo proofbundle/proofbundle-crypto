@@ -1,0 +1,2 @@
+
+Ed448 vs OpenSSL + on-disk KAT: 148 pass, 0 fail

@@ -1,0 +1,4 @@
+P-256: 9 non-canonical forms; original build accepted 6, strict accepted 0, OpenSSL accepted 0
+P-384: 9 non-canonical forms; original build accepted 6, strict accepted 0, OpenSSL accepted 0
+
+74 pass, 0 fail
