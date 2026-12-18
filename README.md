@@ -35,11 +35,9 @@ Run on 2026-12-17 with Node v24.19.0, each file as `cd crypto && node <file>`. E
 
 Files that print a pass/fail count total 1578 pass, 0 fail. All 24 files exit 0.
 
-`t_slh_dsa.mjs` reports 2 skipped. The first is a 2026-09-24 corpus case whose seed is 32 bytes where FIPS 205 takes 48, and which carries no expected outputs, so the test records it as unusable. The second is the byte-level differential against the noble post-quantum library, which is not shipped here; set `PB_NOBLE_BUNDLE` to a noble bundle to run it. On the build host, with that bundle present, the same file reported 26 pass, 0 fail, 1 skipped.
+`t_vault_stream.mjs` requires the `zstd` command-line program on `PATH`: `crypto/vault-stream.mjs` runs `zstd` to compress vault records. Without `zstd`, that test exits with `spawn zstd ENOENT`.
 
-## NIST ACVP
-
-The earlier replay of these modules against the NIST ACVP sample vectors (ACVP-Server repository) reported, per its log, 13,623 passed, 0 failed and 10,631 not run, with the reason recorded for every not-run group (parameter sets or modes not offered by the module, bit-oriented lengths, P-224 and binary curves, AES-GCM with 128-bit keys, and similar). That log is from the build host and is not re-run here.
+`t_slh_dsa.mjs` reports 2 skipped. The first is a 2026-09-24 corpus case whose seed is 32 bytes where FIPS 205 takes 48, and which carries no expected outputs, so the test records it as unusable. The second is the byte-level differential against the noble post-quantum library, which is not shipped here; set `PB_NOBLE_BUNDLE` to a noble bundle to run it.
 
 ## Changes from the original files
 
